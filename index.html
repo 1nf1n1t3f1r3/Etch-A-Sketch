@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Etch-A-Sketch</title>
+  </head>
+  <body>
+    <div id="container"></div>
+
+    <div id="controls">
+      <input type="number" id="grid-size-input" min="1" max="100" value="16" />
+      <button id="grid-size-button">Create Grid</button>
+      <p>Create a New Grid of 1-100 Squares</p>
+    </div>
+
+    <div id="hovermode">
+      <label for="hover-mode">Hover Mode:</label>
+      <select id="hover-mode">
+        <option value="basic">Basic</option>
+        <option value="gradual">Gradual</option>
+        <option value="random">Random</option>
+      </select>
+    </div>
+
+    <div id="download">
+      <button id="download-button">Download as PNG</button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

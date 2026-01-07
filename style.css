@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #ffffff;
+}
+
+.square {
+  flex: 0 0 calc(100% / var(--grid-size));
+  height: calc(100% / var(--grid-size));
+  border: 1px solid black;
+}
+
+#controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px;
+  gap: 10px;
+}
+
+#hovermode {
+  margin: 10px;
+}
+
+#container {
+  display: flex;
+  flex-wrap: wrap;
+
+  width: min(100vmin, 66vmin);
+  height: min(100vmin, 66vmin);
+}
